@@ -25,6 +25,6 @@ We build your homepage preview — a real, custom design, free.
 Love it? We build the full site. Not for you? No cost, no obligation.
 
 Contact
-🌐 Website: pixelambit.com
+🌐 Website: [pixelambit.com](https://pixelambit.com)
 📧 Email: hello@pixelambit.com
 📱 Instagram :https://www.instagram.com/pixelambit/
